@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5efe3;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #29231b;
+}
+
+/* Navbar */
+
+nav {
+    width: 100%;
+    background-color: #17130f;
+    border-bottom: 3px solid #c49a45;
+}
+
+.nav {
+    width: 90%;
+    min-height: 90px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.image img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.list ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.list ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.list ul li a:hover {
+    color: #d4a94e;
+}
+
+/* Buttons */
+
+.btn,
+.btn2 {
+    padding: 11px 20px;
+    border: 1px solid #c49a45;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn {
+    background-color: #c49a45;
+}
+
+.btn2 {
+    background-color: transparent;
+}
+
+.btn a {
+    color: #17130f;
+    text-decoration: none;
+}
+
+.btn2 a {
+    color: white;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #e3bd69;
+}
+
+.btn2:hover {
+    background-color: #c49a45;
+}
+
+/* Main Heading */
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    color: #8c641e;
+    margin-top: 45px;
+    margin-bottom: 25px;
+}
+
+/* Main Image */
+
+body > img {
+    display: block;
+    width: 85%;
+    height: 450px;
+    object-fit: cover;
+    margin: auto;
+    border-radius: 10px;
+    border: 4px solid #c49a45;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* History Heading */
+
+h2 {
+    width: 85%;
+    margin: 40px auto 20px;
+    font-size: 30px;
+    color: #79551e;
+    border-left: 5px solid #c49a45;
+    padding-left: 15px;
+}
+
+/* History Paragraph */
+
+p {
+    width: 85%;
+    margin: auto;
+    font-size: 18px;
+    line-height: 2;
+    text-align: justify;
+    color: #39332b;
+    padding-bottom: 50px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .nav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .list ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .list ul li a {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    body > img {
+        width: 92%;
+        height: 250px;
+    }
+
+    h2 {
+        width: 92%;
+        font-size: 23px;
+    }
+
+    p {
+        width: 92%;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}

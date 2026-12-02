@@ -1,0 +1,441 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5efe3;
+    color: #29231b;
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.7;
+}
+
+html {
+    scroll-padding-top: 100px;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+
+
+
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 480px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(
+            rgba(20, 15, 10, 0.88),
+            rgba(20, 15, 10, 0.88)
+        ),
+        url("https://images.unsplash.com/photo-1524231757912-21f4fe3a7200");
+
+    background-size: cover;
+    background-position: center;
+    border-bottom: 4px solid #c49a45;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.small-title {
+    color: #d4af55;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: #d4af55;
+    font-size: clamp(40px, 7vw, 70px);
+    letter-spacing: 7px;
+    margin-bottom: 15px;
+}
+
+.hero h3 {
+    color: #fffaf1;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.small-title) {
+    color: #e8dcc5;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #c49a45;
+    color: #17130f;
+    border: 1px solid #d4af55;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: transparent;
+    color: #d4af55;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+main {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+section {
+    margin: 35px 0;
+    padding: 40px;
+    background: #fffaf1;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(60, 40, 15, 0.08);
+}
+
+section h2 {
+    color: #8a6221;
+    font-size: clamp(23px, 4vw, 32px);
+    border-bottom: 2px solid #c49a45;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #514534;
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.introduction {
+    margin-top: 45px;
+}
+
+.introduction p {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+
+/* =========================
+   ERA HEADINGS
+========================= */
+
+.era-heading {
+    margin: 55px 0 25px;
+    padding: 20px 25px;
+
+    background: #17130f;
+    border-left: 5px solid #c49a45;
+    border-radius: 5px;
+}
+
+.era-heading h3 {
+    color: #d4af55;
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.era-heading p {
+    color: #e8dcc5;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   WAR CARDS
+========================= */
+
+.section-intro {
+    margin-bottom: 30px;
+}
+
+.war-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.war-card {
+    position: relative;
+    background: #f5efe3;
+    border: 1px solid #dfcda9;
+    border-radius: 9px;
+
+    padding: 28px 25px;
+    transition: 0.3s;
+}
+
+.war-card:hover {
+    transform: translateY(-5px);
+    border-color: #c49a45;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.war-number {
+    display: inline-block;
+    color: #a77b2f;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #c49a45;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+}
+
+.war-card h3 {
+    color: #76521c;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.war-date {
+    color: #a77b2f !important;
+    font-weight: bold;
+    font-size: 14px !important;
+}
+
+.war-card p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.war-card .result {
+    border-top: 1px solid #d8c7a7;
+    padding-top: 12px;
+    margin-top: 15px;
+    color: #70501d;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* =========================
+   FAMOUS BATTLES
+========================= */
+
+.battle-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.battle-item {
+    background: #f5efe3;
+    padding: 20px;
+    border-left: 4px solid #c49a45;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.battle-item:hover {
+    background: #eee2ca;
+    transform: translateX(4px);
+}
+
+.battle-item span {
+    color: #a77b2f;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.battle-item h3 {
+    color: #76521c;
+    font-size: 19px;
+    margin: 5px 0;
+}
+
+.battle-item p {
+    font-size: 14px;
+}
+
+
+/* =========================
+   ENDING SECTION
+========================= */
+
+.ending {
+    text-align: center;
+    background: #17130f;
+    border: 2px solid #c49a45;
+}
+
+.ending h2 {
+    color: #d4af55;
+    border-color: #c49a45;
+}
+
+.ending p {
+    color: #e8dcc5;
+    font-size: 17px;
+    margin: 25px 0;
+}
+
+.ending h3 {
+    color: #d4af55;
+    margin-bottom: 25px;
+}
+
+.ending a {
+    display: inline-block;
+    background: #c49a45;
+    color: #17130f;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.ending a:hover {
+    background: #fffaf1;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #17130f;
+    color: #e8dcc5;
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 3px solid #c49a45;
+    margin-top: 50px;
+}
+
+footer h2 {
+    color: #d4af55;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .nav {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .nav-links ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .war-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    main {
+        width: 94%;
+    }
+
+    .nav-links ul {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 40px 15px;
+    }
+
+    .hero h1 {
+        letter-spacing: 3px;
+    }
+
+    .hero h3 {
+        font-size: 18px;
+    }
+
+    .hero-content > p:not(.small-title) {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 25px 17px;
+    }
+
+    .era-heading {
+        padding: 17px;
+    }
+
+    .era-heading h3 {
+        font-size: 18px;
+    }
+
+    .war-card {
+        padding: 22px 18px;
+    }
+
+    .war-card h3 {
+        font-size: 19px;
+    }
+
+    .battle-list {
+        grid-template-columns: 1fr;
+    }
+
+}

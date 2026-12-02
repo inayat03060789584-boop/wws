@@ -1,0 +1,30 @@
+import "./Ahmad.css";
+
+
+
+
+
+
+
+export default function SultanIbrahimI() {
+  return (
+    <>
+      <h1> Sultan Ibrahim I</h1>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRdaY3fsamJ9wUjtkFobdqyCpcrvQZQe83EM3_m4nAgw&s=10"></img>
+            <h2> Sultan Ibrahim I – Complete History</h2>
+<p>
+Sultan Ibrahim I was the nineteenth ruler of the Ottoman Empire. He was born on 5 November 1615 in Constantinople, the capital of the empire. He was the son of Sultan Ahmed I and Kösem Sultan, and the younger brother of Sultan Murad IV. Ibrahim grew up in the royal palace during a period of political uncertainty and frequent changes in Ottoman leadership. After his father died in 1617, his brother Murad eventually became sultan in 1623. During Murad's reign, Ibrahim lived under close supervision inside the palace. Because Ottoman princes faced serious dangers during struggles for the throne, Ibrahim spent many years away from government responsibilities. When Murad IV died on 8 February 1640 without leaving a surviving son to inherit the throne, Ibrahim became the next sultan. His accession brought an end to his long years as a prince and began a new period in Ottoman history.
+
+When Ibrahim became sultan in 1640, the Ottoman Empire was recovering from years of political and military difficulties. His brother Murad IV had restored central authority and achieved important victories against the Safavid Empire, but financial pressures and administrative problems remained. Ibrahim had little experience in government, so he initially depended on experienced officials and his mother, Kösem Sultan, who continued to exercise considerable influence at court. During the early years of his reign, the empire experienced a relatively peaceful period in its eastern territories following the Treaty of Zuhab in 1639. Grand Vizier Kemankeş Kara Mustafa Pasha attempted to improve government finances, control unnecessary spending, and strengthen the administration. However, disagreements between the sultan, palace officials, and senior ministers gradually weakened the stability of the government.
+
+As Ibrahim's reign continued, palace politics became increasingly complicated. Different officials and influential members of the royal court competed for the sultan's attention and influence over state decisions. Ibrahim's personal interests and the growing expenses of the royal household placed additional pressure on the imperial treasury. In 1644, Kemankeş Kara Mustafa Pasha was removed from his position and later executed after losing the sultan's support. His removal weakened an important source of administrative stability. Several grand viziers followed one another, and government policies became less consistent. The influence of palace favourites increased, while officials struggled to maintain control over financial and political affairs. These developments contributed to growing dissatisfaction among military leaders, government administrators, and sections of the population.
+
+One of the most important events of Ibrahim's reign was the beginning of the long Ottoman-Venetian War in 1645. The conflict developed from Ottoman ambitions in the eastern Mediterranean and disputes involving Venetian control of important territories and sea routes. The Ottoman government launched a major expedition against the island of Crete, which was controlled by Venice. Ottoman forces captured the important city of Chania in 1645, beginning a prolonged struggle for control of the island. The war continued for many years and required enormous financial and military resources. Although the Ottomans achieved important territorial gains, the Venetian navy remained a serious challenge in the Mediterranean. The conflict also affected trade and placed additional pressure on the empire's finances. The campaign for Crete became one of the defining military events of Ibrahim's reign, but its long duration contributed to political and economic difficulties.
+
+By 1648, opposition to Ibrahim had become increasingly serious. Military leaders, religious authorities, and influential government officials were dissatisfied with the political situation, financial problems, and the influence of palace favourites. A rebellion developed in Constantinople, bringing together different groups that wanted a change in leadership. The rebels demanded Ibrahim's removal, and the influential religious scholar Sheikh-ul-Islam played an important role in supporting the decision to depose him. In August 1648, Ibrahim was removed from the throne and replaced by his young son, Mehmed IV, who was only six years old. Ibrahim was confined after his deposition and was killed on 18 August 1648. His death ended a reign of approximately eight years and created another major change in the Ottoman dynasty. His removal demonstrated the growing influence of military, religious, and political groups in deciding who would occupy the Ottoman throne.
+
+Sultan Ibrahim I is remembered as a ruler whose reign was marked by court rivalries, financial difficulties, and the beginning of the long war for Crete. His government achieved some military successes, particularly the capture of Chania in 1645, but the continuing conflict with Venice placed a heavy burden on the empire. His reign also revealed the importance of powerful officials and palace factions in Ottoman politics during the seventeenth century. After his death, his son Sultan Mehmed IV inherited the throne as a child, while his mother, Turhan Sultan, and grandmother, Kösem Sultan, became important figures in the struggle for influence over the government. Ibrahim's period on the throne was relatively short, but it played a significant role in shaping the political history of the Ottoman Empire during the seventeenth century.
+</p>
+    </>
+  );
+}

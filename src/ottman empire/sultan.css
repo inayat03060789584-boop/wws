@@ -1,0 +1,132 @@
+nav {
+    background-color:#111a38;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+.nav {
+    min-height: 85px;
+    width: 92%;
+    max-width: 1400px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.image img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.list ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.list ul li a {
+    color: #f5efe3;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.list ul li a:hover {
+    color: #d4af55;
+}
+
+
+/* NAVBAR SIGN UP AND LOGIN LINKS */
+
+/* .list ul li:nth-last-child(2) a,
+.list ul li:last-child a {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid #c49a45;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.list ul li:nth-last-child(2) a {
+    background-color: #c49a45;
+    color: #17130f;
+} */
+
+/* .list ul li:last-child a {
+    color: #c49a45;
+}
+
+.list ul li:nth-last-child(2) a:hover,
+.list ul li:last-child a:hover {
+    background-color: #f5efe3;
+    color: #17130f;
+} */
+
+.sultan-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.sultan-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px #0002;
+}
+
+.sultan-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.sultan-card h2 {
+    color: #8b6508;
+    text-align: center;
+}
+
+.sultan-card ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.sultan-card p {
+    line-height: 1.6;
+}
+
+.sultan-card a {
+    display: inline-block;
+    background: #8b6508;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.sultan-card a:hover {
+    background: #5c4305;
+}
+
+@media (max-width: 900px) {
+    .sultan-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .sultan-container {
+        grid-template-columns: 1fr;
+    }
+}

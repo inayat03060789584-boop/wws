@@ -1,0 +1,371 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5efe3;
+    color: #29231b;
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.8;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 55px 25px;
+    scroll-margin-top: 90px;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #c49a45;
+    margin: 10px auto;
+    width: 85%;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    background-color: #17130f;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+.nav {
+    min-height: 85px;
+    width: 92%;
+    max-width: 1400px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.image img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.list ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.list ul li a {
+    color: #f5efe3;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.list ul li a:hover {
+    color: #d4af55;
+}
+
+
+/* NAVBAR SIGN UP AND LOGIN LINKS */
+
+.list ul li:nth-last-child(2) a,
+.list ul li:last-child a {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid #c49a45;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.list ul li:nth-last-child(2) a {
+    background-color: #c49a45;
+    color: #17130f;
+}
+
+.list ul li:last-child a {
+    color: #c49a45;
+}
+
+.list ul li:nth-last-child(2) a:hover,
+.list ul li:last-child a:hover {
+    background-color: #f5efe3;
+    color: #17130f;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    text-align: center;
+    padding-top: 65px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    color: #9a7027;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero h4 {
+    font-size: 25px;
+    color: #6e4b19;
+    margin-top: 25px;
+}
+
+.hero h6 {
+    font-size: 16px;
+    color: #92713c;
+    margin: 10px 0;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: 15px auto;
+    font-size: 17px;
+}
+
+.center-text {
+    color: #9a7027;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+
+section h2 {
+    font-size: clamp(24px, 4vw, 32px);
+    color: #8a6221;
+    border-bottom: 2px solid #c49a45;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+section h4 {
+    color: #76521c;
+    font-size: 21px;
+    margin: 15px 0;
+}
+
+
+/* =========================
+   PARAGRAPHS
+========================= */
+
+section p {
+    font-size: 17px;
+    margin: 15px 0;
+    color: #40372c;
+}
+
+
+/* =========================
+   LISTS
+========================= */
+
+section ul,
+section ol {
+    padding-left: 35px;
+    margin: 20px 0;
+}
+
+section li {
+    padding: 5px 0;
+    font-size: 16px;
+}
+
+section li::marker {
+    color: #a77b2f;
+    font-weight: bold;
+}
+
+
+/* =========================
+   SECTION IMAGES
+========================= */
+
+section img:not(.hero-image) {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   SECTION BACKGROUND
+========================= */
+
+#overview,
+#golden-age,
+#dark-age,
+#sultans,
+#battles,
+#architecture,
+#culture,
+#fall,
+#timeline,
+#women,
+#legacy {
+    background-color: #fffaf1;
+    margin: 25px 0;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(70, 50, 20, 0.08);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #17130f;
+    color: #f5efe3;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 50px;
+    border-top: 3px solid #c49a45;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #e4d4b4;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .nav {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .list ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+
+    .nav {
+        width: 95%;
+    }
+
+    .list ul {
+        gap: 10px;
+    }
+
+    .list ul li a {
+        font-size: 13px;
+    }
+
+    .list ul li:nth-last-child(2) a,
+    .list ul li:last-child a {
+        padding: 6px 10px;
+    }
+
+    .hero {
+        padding-top: 35px;
+    }
+
+    .hero h1 {
+        letter-spacing: 2px;
+    }
+
+    .hero-image {
+        height: 240px;
+    }
+
+    .hero h4 {
+        font-size: 19px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    section p {
+        font-size: 15px;
+    }
+
+    section li {
+        font-size: 14px;
+    }
+
+    #overview,
+    #golden-age,
+    #dark-age,
+    #sultans,
+    #battles,
+    #architecture,
+    #culture,
+    #fall,
+    #timeline,
+    #women,
+    #legacy {
+        padding: 22px 15px;
+    }
+
+}
