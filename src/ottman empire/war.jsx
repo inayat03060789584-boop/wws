@@ -1,9 +1,9 @@
-import Navbar from "./navbar";
+
 import "./war.css"
 export default function War() {
   return (
     <>
-    <Navbar/>
+
     <header class="hero">
       <div class="hero-content">
 

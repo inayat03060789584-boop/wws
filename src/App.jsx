@@ -1,19 +1,7 @@
-
-import Navbar from "./ottman empire/navbar.jsx";
-
-import Ahmad from "./ottman empire/Ahmad.jsx"
-
-
+import AppRouter from "./ottman empire/router";
 
 function App() {
-  return (
-    <>
-
-  <Ahmad/>
-  </>
-
-
-  );
+  return <AppRouter />;
 }
 
 export default App;

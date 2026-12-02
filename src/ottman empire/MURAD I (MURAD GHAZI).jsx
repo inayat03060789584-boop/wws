@@ -1,6 +1,6 @@
 import "./Ahmad.css";
 
-function MURADI() {
+export default function MURADI() {
   return (
     <>
        <h1>MURAD I (MURAD GHAZI)</h1>

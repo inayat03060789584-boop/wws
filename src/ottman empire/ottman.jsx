@@ -1,20 +1,20 @@
-import Navbar from "./navbar";
+
 import "./ottman.css";
 export default function Ottman() {
   return (
     <>
-    <Navbar/>
-      <main>
-        <section id="home" className="hero">
-          <h1>OTTOMAN HISTORY</h1>
 
-          <img
-            src="https://images.openai.com/static-rsc-4/bJiTYmLmpXVWMDPT6_OIrNtm5LdiBO2LCck7N_Gg-i2Hxr7iCh8od5A0x0xwAcLYMPEFRWHXbtxLHahi84rDNSxM3_3FG7n93p7WEKZgeTL0IG64mUzQjOkh9wUdyCMSw9_9NPdE3pkOUBWDsaWjOeGIKXa81x1eeGh-c-cPKgH2e9DX3CWXXtEvjAfdxFK7?purpose=fullsize"
-            alt="Ottoman Empire historical image"
+       <main> 
+        <section id="home" className="hero"> 
+          {/* <h1>OTTOMAN HISTORY</h1> */}
+
+           <img
+            src="https://historyuk.s3.eu-west-2.amazonaws.com/s3fs-public/styles/768x432/public/2022-04/Osman%20I-min.jpg?itok=7b42_IyM"
+            
             className="hero-image"
-          />
+          /> 
 
-          <h4>The Rise, Glory, and Fall of a Great Empire</h4>
+          {/* <h4>The Rise, Glory, and Fall of a Great Empire</h4>
           <h6>Explore Six Centuries of History</h6>
 
           <p>
@@ -25,8 +25,8 @@ export default function Ottman() {
 
           <p className="center-text">
             Explore the Empire | Discover Its Legacy
-          </p>
-        </section>
+           </p> */} 
+         </section> 
 
         <hr />
 
@@ -253,8 +253,9 @@ export default function Ottman() {
       </main>
 
       <footer>
-        <p>© 2026 Ottoman History | All Rights Reserved</p>
-        <p>Explore the Empire | Discover Its Legacy</p>
+        <center>
+        <p>© 2026 Ottoman History | All Rights Reserved</p><p>Explore the Empire | Discover Its Legacy</p>
+        </center>
       </footer>
     </>
   );

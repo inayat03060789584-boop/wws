@@ -1,4 +1,4 @@
-import './App.css'
+import "./Ahmad.css";
 
 export default function SultanSelimII() {
   return (

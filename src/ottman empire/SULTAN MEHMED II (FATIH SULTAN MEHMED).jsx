@@ -1,6 +1,6 @@
 import "./Ahmad.css"
 
-function SULTANMEHMEDII() {
+export default function SULTANMEHMEDII() {
   return (
     <>
      <h1> SULTAN MEHMED II (FATIH SULTAN MEHMED)</h1>

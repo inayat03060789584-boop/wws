@@ -1,22 +1,33 @@
-// import { BrowserRouter, Routes, Route } from "react-router-dom";
+import "./Navbar.css";
+import { Link, NavLink } from "react-router-dom";
 
-// import Navbar from "./ottman empire/Navbar.jsx";
-// import Ottman from "./ottman empire/ottman.jsx";
-// import Sultan from "./ottman empire/Sultan.jsx";
-// import War from "./ottman empire/War.jsx";
-// import Women from "./ottman empire/Women.jsx";
+export default function Navbar() {
+  return (
+    <header className="site-navbar">
+      <nav className="nav">
+        <Link to="/" className="nav-logo">
+          <span className="nav-logo-title">OTTOMAN EMPIRE</span>
+          <span className="nav-logo-sub">1299 – 1922</span>
+        </Link>
 
-// export default function Navbar() {
-//   return (
-//     <BrowserRouter>
-//       <Navbar />
-
-//       <Routes>
-//         <Route path="/" element={<Ottman />} />
-//         <Route path="/sultan" element={<Sultan />} />
-//         <Route path="/war" element={<War />} />
-//         <Route path="/women" element={<Women />} />
-//       </Routes>
-//     </BrowserRouter>
-//   );
-// }
+        <ul className="nav-links">
+          <li>
+            <NavLink to="/" end className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+              Home
+            </NavLink>
+          </li>
+          <li>
+            <NavLink to="/sultan" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+              Sultan History
+            </NavLink>
+          </li>
+          <li>
+            <NavLink to="/war" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+              Wars
+            </NavLink>
+          </li>
+        </ul>
+      </nav>
+    </header>
+  );
+}

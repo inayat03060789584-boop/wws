@@ -1,6 +1,6 @@
 
 import "./Ahmad.css";
-function OSMANI() {
+export default function OSMANI() {
   return (
     <>
       <h1>OSMAN I (OSMAN GHAZI)</h1>

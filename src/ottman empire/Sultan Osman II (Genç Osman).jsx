@@ -3,7 +3,7 @@ import "./Ahmad.css"
 export default function SultanOsmanII () {
   return (
     <>
-     <H1>Sultan Osman II (Genç Osman)</H1>
+     <h1>Sultan Osman II (Genç Osman)</h1>
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWGmQa1-aJM5DglTVVimNkr9_p9uyXaFpTFR1UN8WCzv_Ay-LzgIlabHSv&s=10"></img>
         <h2> Sultan Osman II (Genç Osman) – Complete History</h2>
 <p>
