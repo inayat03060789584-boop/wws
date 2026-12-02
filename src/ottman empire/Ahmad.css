@@ -11,7 +11,6 @@ body {
     color: #29231b;
 }
 
-/* Navbar */
 
 nav {
     width: 100%;
@@ -52,7 +51,6 @@ nav {
     color: #d4a94e;
 }
 
-/* Buttons */
 
 .btn,
 .btn2 {
@@ -89,7 +87,6 @@ nav {
     background-color: #c49a45;
 }
 
-/* Main Heading */
 
 h1 {
     text-align: center;
@@ -99,12 +96,11 @@ h1 {
     margin-bottom: 25px;
 }
 
-/* Main Image */
 
-body > img {
+img {
     display: block;
     width: 85%;
-    height: 450px;
+    height: 600px;
     object-fit: cover;
     margin: auto;
     border-radius: 10px;
@@ -112,7 +108,6 @@ body > img {
     box-shadow: 0 8px 25px rgba(0,0,0,0.2);
 }
 
-/* History Heading */
 
 h2 {
     width: 85%;
@@ -123,7 +118,6 @@ h2 {
     padding-left: 15px;
 }
 
-/* History Paragraph */
 
 p {
     width: 85%;
@@ -135,7 +129,6 @@ p {
     padding-bottom: 50px;
 }
 
-/* Responsive Design */
 
 @media (max-width: 768px) {
 

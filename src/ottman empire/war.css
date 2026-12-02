@@ -1,8 +1,3 @@
-
-/* =========================
-   GENERAL SETTINGS
-========================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -20,20 +15,6 @@ body {
 html {
     scroll-padding-top: 100px;
 }
-
-
-/* =========================
-   NAVBAR
-========================= */
-
-
-
-
-
-
-/* =========================
-   HERO SECTION
-========================= */
 
 .hero {
     min-height: 480px;
@@ -105,11 +86,6 @@ html {
     color: #d4af55;
 }
 
-
-/* =========================
-   MAIN CONTENT
-========================= */
-
 main {
     width: 90%;
     max-width: 1250px;
@@ -139,10 +115,6 @@ section p {
 }
 
 
-/* =========================
-   INTRODUCTION
-========================= */
-
 .introduction {
     margin-top: 45px;
 }
@@ -151,11 +123,6 @@ section p {
     font-size: 17px;
     line-height: 1.9;
 }
-
-
-/* =========================
-   ERA HEADINGS
-========================= */
 
 .era-heading {
     margin: 55px 0 25px;
@@ -177,11 +144,6 @@ section p {
     font-size: 14px;
     margin-top: 5px;
 }
-
-
-/* =========================
-   WAR CARDS
-========================= */
 
 .section-intro {
     margin-bottom: 30px;
@@ -246,11 +208,6 @@ section p {
     font-size: 14px;
 }
 
-
-/* =========================
-   FAMOUS BATTLES
-========================= */
-
 .battle-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -287,10 +244,6 @@ section p {
     font-size: 14px;
 }
 
-
-/* =========================
-   ENDING SECTION
-========================= */
 
 .ending {
     text-align: center;
@@ -330,10 +283,6 @@ section p {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
-
 footer {
     background: #17130f;
     color: #e8dcc5;
@@ -354,11 +303,6 @@ footer p {
     margin: 8px 0;
 }
 
-
-/* =========================
-   TABLET RESPONSIVE
-========================= */
-
 @media (max-width: 850px) {
 
     .nav {
@@ -377,12 +321,6 @@ footer p {
     }
 
 }
-
-
-/* =========================
-   MOBILE RESPONSIVE
-========================= */
-
 @media (max-width: 600px) {
 
     main {
